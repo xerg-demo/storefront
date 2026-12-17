@@ -1,0 +1,28 @@
+{
+  "name": "@larkfield/storefront",
+  "version": "0.4.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@sentry/nextjs": "^8.40.0",
+    "@stripe/stripe-js": "^4.10.0",
+    "@vercel/analytics": "^1.4.1",
+    "next": "15.1.0",
+    "posthog-js": "^1.194.0",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "eslint": "^9.16.0",
+    "eslint-config-next": "15.1.0",
+    "typescript": "^5.7.2"
+  }
+}

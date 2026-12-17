@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "regions": ["iad1"],
+  "rewrites": [
+    { "source": "/api/orders/:path*", "destination": "https://api.larkfield.test/v1/:path*" }
+  ]
+}
